@@ -14,12 +14,23 @@ as `file:line  rule  message`. Fix every problem it prints, and `git add` any fi
 changed since `git add`, before you commit and push. A few rules need the store's own data, so only the build checks them; `pnpm check` names
 them at the end.
 
-<!-- BEGIN:nextjs-agent-rules -->
+## Adding an image to the theme
 
-## This is NOT the Next.js you know
+1. Put the file in `src/theme/media/`, directly in the folder: PNG, JPEG or WebP, at most 2 MB, 1 to 10,000 pixels a side.
+   Name it with plain letters, digits, `-` and `_`, and a lower-case `.png`, `.jpg`, `.jpeg` or `.webp`, such as
+   `haldi-home.webp`. The theme holds at most 100 images and 20 MB of them. No SVG or video.
+2. Show it in a page or component with core's `ThemeImage`, its words from the content like any other text:
 
-This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.
+   ```tsx
+   import { ThemeImage, useStorefront } from '@dripfunnel/storefront-core/theme'
 
-This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
+   const { t } = useStorefront()
+   <ThemeImage src="haldi-home.webp" alt={t('pages.home.bannerAlt')} ratio={1.5} />
+   ```
 
-<!-- END:nextjs-agent-rules -->
+   Or as a background in a CSS Module: `background-image: url(media/haldi-home.webp);`.
+3. `git add` the image with the code that uses it, run `pnpm check`, and push.
+
+`src` is the file's name, written out; `pnpm check` refuses a name with no file in `src/theme/media/`, and a file whose
+bytes aren't the image type its name says. `pnpm dev` shows both a `ThemeImage` and a CSS background image. A picture
+the merchant uploaded in Storefront › Assets is shown with `MerchantImage` and its asset id instead.
