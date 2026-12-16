@@ -2,7 +2,7 @@
 
 import { useEffect, useId, useRef, useState } from 'react'
 import type { KeyboardEvent } from 'react'
-import { Link, useAccount, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { Link, useAccount, useStorefront } from '@shopevy/storefront-core/theme'
 import styles from '../../styles/layout.module.css'
 
 /**

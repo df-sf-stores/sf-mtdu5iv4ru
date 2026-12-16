@@ -2,7 +2,7 @@
 
 import { createContext, use, useEffect, useRef, useState } from 'react'
 import type { ReactNode } from 'react'
-import { Link, useInView } from '@dripfunnel/storefront-core/theme'
+import { Link, useInView } from '@shopevy/storefront-core/theme'
 import styles from '../../styles/policy.module.css'
 
 type Entry = { id: string; title: string }

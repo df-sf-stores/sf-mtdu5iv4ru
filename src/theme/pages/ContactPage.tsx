@@ -1,4 +1,4 @@
-import { Link, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { Link, useStorefront } from '@shopevy/storefront-core/theme'
 import { Band, Eyebrow, Facts, NextPage, companyStyles as styles } from '../components/Company'
 import { useContact } from '../components/contact'
 import { Layout, chatPath } from '../components/Layout'

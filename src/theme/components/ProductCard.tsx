@@ -1,4 +1,4 @@
-import type { ProductCard as Card } from '@dripfunnel/storefront-core/theme'
+import type { ProductCard as Card } from '@shopevy/storefront-core/theme'
 import { ShopCard } from './ShopCard'
 import styles from '../styles/shop.module.css'
 

@@ -1,7 +1,7 @@
 'use client'
 
 import { useState } from 'react'
-import { Link } from '@dripfunnel/storefront-core/theme'
+import { Link } from '@shopevy/storefront-core/theme'
 import type { FaqItem } from '../faqGroups'
 import styles from '../../styles/landing.module.css'
 

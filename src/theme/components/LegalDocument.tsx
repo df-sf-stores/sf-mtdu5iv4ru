@@ -1,4 +1,4 @@
-import { useStorefront } from '@dripfunnel/storefront-core/theme'
+import { useStorefront } from '@shopevy/storefront-core/theme'
 import { useContact } from './contact'
 import { LegalSection, LegalSpy, LegalToc } from './interactive/LegalToc'
 import styles from '../styles/policy.module.css'

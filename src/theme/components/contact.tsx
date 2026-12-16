@@ -1,4 +1,4 @@
-import { useStorefront } from '@dripfunnel/storefront-core/theme'
+import { useStorefront } from '@shopevy/storefront-core/theme'
 
 /**
  * How to reach the shop: the store's own settings first, then the details written in `content/en/common.json`

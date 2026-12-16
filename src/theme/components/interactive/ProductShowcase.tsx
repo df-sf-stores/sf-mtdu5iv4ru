@@ -1,7 +1,7 @@
 'use client'
 
 import { useState } from 'react'
-import { Link, useListing, useStorefront, type CollectionCard } from '@dripfunnel/storefront-core/theme'
+import { Link, useListing, useStorefront, type CollectionCard } from '@shopevy/storefront-core/theme'
 import { ArrowRight } from '../HeroSlide'
 import { ShopCard } from '../ShopCard'
 import { cx } from '../cx'

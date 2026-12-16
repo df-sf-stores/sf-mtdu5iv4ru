@@ -1,5 +1,5 @@
 import { useId } from 'react'
-import { useStorefront } from '@dripfunnel/storefront-core/theme'
+import { useStorefront } from '@shopevy/storefront-core/theme'
 import { Band, Closing, CompanyHero, Eyebrow, Heading, Values, companyStyles as styles, usePictured } from '../components/Company'
 import { Layout } from '../components/Layout'
 

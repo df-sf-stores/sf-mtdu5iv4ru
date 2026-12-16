@@ -1,4 +1,4 @@
-import { Image, Link, Price, useStorefront, type ProductCard } from '@dripfunnel/storefront-core/theme'
+import { Image, Link, Price, useStorefront, type ProductCard } from '@shopevy/storefront-core/theme'
 import { NoPhoto } from './NoPhoto'
 import styles from '../styles/landing.module.css'
 

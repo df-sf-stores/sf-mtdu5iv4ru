@@ -2,7 +2,7 @@
 
 import { useId, useState } from 'react'
 import type { ReactNode } from 'react'
-import { Checkbox, PriceRange, Select, useLoadOnScroll, useStorefront, type Listing, type ProductCard, type SortKey } from '@dripfunnel/storefront-core/theme'
+import { Checkbox, PriceRange, Select, useLoadOnScroll, useStorefront, type Listing, type ProductCard, type SortKey } from '@shopevy/storefront-core/theme'
 import { ListingCard } from '../ListingCard'
 import shop from '../../styles/shop.module.css'
 import styles from '../../styles/listing.module.css'
